@@ -1,5 +1,5 @@
-STATUS: szkic Vinted – do potwierdzenia: cena
-CENA: [cena]
+STATUS: gotowe
+CENA: 279 zł (minimum 245 zł)
 
 TYTUŁY (5 propozycji):
 Azzaro The Most Wanted Parfum 100 ml Męskie Nowe Folia
@@ -14,8 +14,8 @@ Azzaro The Most Wanted Parfum 100 ml Męskie Nowe Folia
 OPIS:
 Azzaro The Most Wanted Parfum 100 ml – męski zapach, nowy w fabrycznej folii.
 
-STAN: nowe, w folii (zdjęcie 1).
-OPAKOWANIE: bez widocznych uszkodzeń na zdjęciu.
+STAN: nowe, w folii.
+OPAKOWANIE: bez uszkodzeń.
 
 ► SZCZEGÓŁY
 • stężenie: Parfum

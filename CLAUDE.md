@@ -51,3 +51,10 @@ Poniższe ustalenia są nowsze i mają pierwszeństwo.
   „MOŻESZ TEŻ KUPIĆ: przez moją stronę cervoboutique.pages.dev (link w bio) po wcześniejszej przedpłacie, a także na Szafa.pl lub Vinted.”
   Maksymalnie 5 hashtagów (np. marka, rodzaj, #outfit, #ootd).
 - Bio: max 150 znaków, bez emoji, link w polu „Linki”.
+
+## Vinted – aktualnie (od 21.12.2026)
+- Kuba chce tytuł i opis na Vinted. Zdjęcia robi sam – nie doradzam przy zdjęciach.
+- Cena: cena rynkowa (typowa cena nowej rzeczy w dużych sklepach w PL, ze źródłem)
+  minus 20% = cena wystawienia, minus 30% = najniższa przy negocjacji. Zaokrąglam w dół.
+  Jeśli gdzieś w sieci jest wyraźnie taniej niż moja cena – mówię o tym jednym zdaniem.
+- Perfumy na Vinted: tylko nowe w fabrycznej folii. Nie piszę „oryginalne”.

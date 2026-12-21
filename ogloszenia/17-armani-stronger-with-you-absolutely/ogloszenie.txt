@@ -1,5 +1,5 @@
-STATUS: szkic Vinted – do potwierdzenia: folia/stan, rysy na pudełku, cena
-CENA: [cena]
+STATUS: gotowe
+CENA: 319 zł (minimum 279 zł)
 
 TYTUŁY (5 propozycji):
 Emporio Armani Stronger With You Absolutely Parfum 100 ml
@@ -12,10 +12,10 @@ TYTUŁ:
 Emporio Armani Stronger With You Absolutely Parfum 100 ml
 
 OPIS:
-Emporio Armani Stronger With You Absolutely, Parfum 100 ml – męski zapach, nowy, nieużywany.
+Emporio Armani Stronger With You Absolutely, Parfum 100 ml – męski zapach, nowy w fabrycznej folii.
 
-STAN: [nowe, w folii – do potwierdzenia]
-OPAKOWANIE: [do potwierdzenia]
+STAN: nowe, w folii.
+OPAKOWANIE: bez uszkodzeń.
 
 ► SZCZEGÓŁY
 • stężenie: Parfum (Parfum pour homme)

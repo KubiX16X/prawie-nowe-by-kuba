@@ -58,3 +58,5 @@ Poniższe ustalenia są nowsze i mają pierwszeństwo.
   minus 20% = cena wystawienia, minus 30% = najniższa przy negocjacji. Zaokrąglam w dół.
   Jeśli gdzieś w sieci jest wyraźnie taniej niż moja cena – mówię o tym jednym zdaniem.
 - Perfumy na Vinted: tylko nowe w fabrycznej folii. Nie piszę „oryginalne”.
+- Poradnik Vinted (tytuły, słowa kluczowe, opisy, hashtagi, błędy, kontakt z kupującym, gotowe odpowiedzi):
+  poradnik-vinted.md. Stosuję go przy każdym ogłoszeniu na Vinted.
